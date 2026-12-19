@@ -94,4 +94,4 @@ Model the post-2022 Bank of Russia tables (unfriendly vs. rouble vs. friendly cu
 
 ## Citation
 
-Meena, M. K., Jindal, R., Bonnada, Y., & Keshri, A. (2026). *Local-Currency Settlement in BRICS Trade: Time-Series Analysis*. MTH442 course project, IIT Kanpur.
+Manish Kumar Meena, Rachit Jindal, Yanesh Bonnada & Anuska Keshri (2026). *Local-Currency Settlement in BRICS Trade: Time-Series Analysis*. MTH442 course project, IIT Kanpur.
