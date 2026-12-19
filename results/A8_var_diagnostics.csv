@@ -1,0 +1,4 @@
+"test","result"
+"VAR stability (all roots < 1)",1
+"Breusch-Godfrey autocorrelation p",0.21
+"Jarque-Bera normality p",0.352

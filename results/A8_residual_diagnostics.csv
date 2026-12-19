@@ -1,0 +1,9 @@
+"series","arima_order","arima_ljungbox_p","arima_shapiro_p","ets_ljungbox_p","ets_shapiro_p"
+"BRICS aggregate - Export receipts","(0,1,0)",0.106,0.285,0.195,0.65
+"China - Export receipts","(0,1,1)",0.315,0.698,0.209,0.72
+"India - Export receipts","(0,1,0)",0.696,0.18,0.754,0.693
+"EU (comparator) - Export receipts","(0,1,1)",0.938,0.336,0.871,0.908
+"BRICS aggregate - Import payments","(0,1,1)",0.504,0.24,0.487,0.161
+"China - Import payments","(0,1,1)",0.663,0.134,0.536,0.18
+"India - Import payments","(2,0,1)",0.439,0.889,0,0.438
+"EU (comparator) - Import payments","(0,1,0)",0.116,0.039,0.05,0.01

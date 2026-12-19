@@ -1,0 +1,5 @@
+"series","transform","adf_p","kpss_p"
+"BRICS aggregate - Export receipts","level",0.046,0.01
+"BRICS aggregate - Export receipts","first difference",0.01,0.1
+"BRICS aggregate - Import payments","level",0.399,0.01
+"BRICS aggregate - Import payments","first difference",0.033,0.1

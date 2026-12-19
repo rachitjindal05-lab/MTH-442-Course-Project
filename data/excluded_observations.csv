@@ -1,0 +1,11 @@
+series,period,reason
+UPI,2026-10,partial month: file covers about 8 of 31 days
+UPI,2022-04,month absent from the uploaded NPCI workbooks; not imputed
+UPI,2022-05,month absent from the uploaded NPCI workbooks; not imputed
+UPI,2023-04,month absent from the uploaded NPCI workbooks; not imputed
+UPI,2023-05,month absent from the uploaded NPCI workbooks; not imputed
+UPI,2024-04,month absent from the uploaded NPCI workbooks; not imputed
+UPI,2024-05,month absent from the uploaded NPCI workbooks; not imputed
+UPI,2025-04,month absent from the uploaded NPCI workbooks; not imputed
+UPI,2025-05,month absent from the uploaded NPCI workbooks; not imputed
+Pix,2026-09,"'Valor Fora do SPI' is blank, so 'Total' equals the SPI part only; excluded"

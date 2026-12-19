@@ -1,0 +1,9 @@
+"partner","flow","drift_logit_per_year","lo95","hi95","pp_per_year_at_50pct","pp_lo95","pp_hi95","share_of_draws_negative","adj_drift_logit_per_year","adj_lo95","adj_hi95"
+"BRICS aggregate","Export receipts",-0.424,-1.087,0.132,-10.604,-27.187,3.311,0.928,-0.404,-1.068,0.121
+"China","Export receipts",-0.429,-1.14,0.175,-10.713,-28.502,4.373,0.919,-0.369,-1.063,0.214
+"India","Export receipts",-0.425,-1.085,0.099,-10.625,-27.114,2.485,0.942,-0.507,-1.172,-0.015
+"EU (comparator)","Export receipts",-0.166,-0.302,-0.015,-4.161,-7.557,-0.381,0.986,-0.201,-0.339,-0.054
+"BRICS aggregate","Import payments",-0.195,-0.308,-0.095,-4.868,-7.711,-2.374,1,-0.186,-0.302,-0.085
+"China","Import payments",-0.229,-0.348,-0.126,-5.723,-8.694,-3.139,1,-0.215,-0.339,-0.113
+"India","Import payments",0.059,-0.133,0.188,1.484,-3.319,4.696,0.344,0.059,-0.134,0.198
+"EU (comparator)","Import payments",-0.054,-0.164,0.053,-1.355,-4.097,1.327,0.847,-0.085,-0.203,0.019

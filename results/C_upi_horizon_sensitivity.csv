@@ -1,0 +1,4 @@
+"model","holdout_mape_pct","sep2027_bn","sep2031_bn"
+"Random walk + drift (end points)",13.44,36.2,186.3
+"ARIMA(0,1,1) with drift",15.72,36.8,184.2
+"Local linear trend (StructTS)",4.02,29.7,64.9

@@ -1,0 +1,33 @@
+"series","model","holdout_rmse_pp","rolling_rmse_pp","rolling_skill_vs_rw","best_rolling"
+"BRICS aggregate - Export receipts","Random walk",10.15,11.82,0,0
+"BRICS aggregate - Export receipts","Random walk + drift",14.9,11.54,0.02,1
+"BRICS aggregate - Export receipts","ARIMA (auto)",10.15,12.02,-0.02,0
+"BRICS aggregate - Export receipts","ETS damped trend",11.95,13.38,-0.13,0
+"China - Export receipts","Random walk",11.7,13.08,0,0
+"China - Export receipts","Random walk + drift",15.43,12.81,0.02,1
+"China - Export receipts","ARIMA (auto)",11.7,13.08,0,0
+"China - Export receipts","ETS damped trend",13.01,14.27,-0.09,0
+"India - Export receipts","Random walk",7.52,11.49,0,0
+"India - Export receipts","Random walk + drift",19.08,11.45,0,1
+"India - Export receipts","ARIMA (auto)",26.28,11.54,0,0
+"India - Export receipts","ETS damped trend",22.9,14.56,-0.27,0
+"EU (comparator) - Export receipts","Random walk",6.43,4.97,0,0
+"EU (comparator) - Export receipts","Random walk + drift",3.61,5.1,-0.03,0
+"EU (comparator) - Export receipts","ARIMA (auto)",3.58,5,0,0
+"EU (comparator) - Export receipts","ETS damped trend",6.92,4.62,0.07,1
+"BRICS aggregate - Import payments","Random walk",3.09,2.39,0,0
+"BRICS aggregate - Import payments","Random walk + drift",5,2.22,0.07,0
+"BRICS aggregate - Import payments","ARIMA (auto)",4.42,2.38,0,0
+"BRICS aggregate - Import payments","ETS damped trend",2.27,2.04,0.15,1
+"China - Import payments","Random walk",3.06,2.52,0,0
+"China - Import payments","Random walk + drift",6.42,2.35,0.07,1
+"China - Import payments","ARIMA (auto)",6.55,2.85,-0.13,0
+"China - Import payments","ETS damped trend",2.6,2.48,0.01,0
+"India - Import payments","Random walk",6.24,7.6,0,0
+"India - Import payments","Random walk + drift",6.82,7.74,-0.02,0
+"India - Import payments","ARIMA (auto)",4.89,4.93,0.35,1
+"India - Import payments","ETS damped trend",5.34,5.47,0.28,0
+"EU (comparator) - Import payments","Random walk",2.74,1.51,0,0
+"EU (comparator) - Import payments","Random walk + drift",2.09,1.54,-0.02,0
+"EU (comparator) - Import payments","ARIMA (auto)",2.15,1.43,0.05,0
+"EU (comparator) - Import payments","ETS damped trend",1.67,1.34,0.11,1

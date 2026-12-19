@@ -1,0 +1,5 @@
+"flow","year","imf_actual_usd_pct","trend_p10","trend_median","trend_p90","ets_damped","actual_below_p10"
+"export_receipts",2022,40,47.9,51.8,54.5,51.6,TRUE
+"export_receipts",2023,22.9,41.8,47.9,53.6,49.2,TRUE
+"import_payments",2022,31.7,33.9,36.2,37.3,35.8,TRUE
+"import_payments",2023,16.8,32.1,35.8,38.4,35.6,TRUE

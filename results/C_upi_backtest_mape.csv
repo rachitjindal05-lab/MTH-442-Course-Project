@@ -1,0 +1,4 @@
+"model","mape_pct"
+"Random walk + drift (end points)",13.44
+"ARIMA(0,1,1) with drift",15.72
+"Local linear trend (StructTS)",4.02

@@ -1,0 +1,3 @@
+"null_hypothesis","p_value"
+"export USD share does not Granger-cause import USD share",0.009
+"import USD share does not Granger-cause export USD share",0.119

@@ -1,0 +1,97 @@
+"horizon_q","series","model","n_origins","rmse_pp","rmse_early_origins_pp","n_early","rmse_late_origins_pp","n_late","skill_vs_rw"
+1,"BRICS aggregate - Export receipts","ARIMA (auto)",19,12.02,9.53,8,13.54,11,-0.02
+1,"BRICS aggregate - Export receipts","ETS damped trend",19,13.38,13.29,8,13.44,11,-0.13
+1,"BRICS aggregate - Export receipts","Random walk",19,11.82,9.53,8,13.23,11,0
+1,"BRICS aggregate - Export receipts","Random walk + drift",19,11.54,8.67,8,13.25,11,0.02
+4,"BRICS aggregate - Export receipts","ARIMA (auto)",16,24.28,30.39,8,15.99,8,-0.02
+4,"BRICS aggregate - Export receipts","ETS damped trend",16,21.06,25.65,8,15.12,8,0.12
+4,"BRICS aggregate - Export receipts","Random walk",16,23.9,30.39,8,14.8,8,0
+4,"BRICS aggregate - Export receipts","Random walk + drift",16,22.94,27.09,8,17.86,8,0.04
+8,"BRICS aggregate - Export receipts","ARIMA (auto)",12,34.37,41.98,8,4.46,4,0
+8,"BRICS aggregate - Export receipts","ETS damped trend",12,24.31,27.82,8,15.02,4,0.29
+8,"BRICS aggregate - Export receipts","Random walk",12,34.37,41.98,8,4.46,4,0
+8,"BRICS aggregate - Export receipts","Random walk + drift",12,25.68,27.14,8,22.48,4,0.25
+1,"BRICS aggregate - Import payments","ARIMA (auto)",19,2.38,2.08,8,2.57,11,0
+1,"BRICS aggregate - Import payments","ETS damped trend",19,2.04,1.84,8,2.17,11,0.15
+1,"BRICS aggregate - Import payments","Random walk",19,2.39,2.42,8,2.36,11,0
+1,"BRICS aggregate - Import payments","Random walk + drift",19,2.22,1.9,8,2.43,11,0.07
+4,"BRICS aggregate - Import payments","ARIMA (auto)",16,3.28,3.19,8,3.36,8,0.35
+4,"BRICS aggregate - Import payments","ETS damped trend",16,2.81,3.29,8,2.25,8,0.44
+4,"BRICS aggregate - Import payments","Random walk",16,5.02,6.08,8,3.68,8,0
+4,"BRICS aggregate - Import payments","Random walk + drift",16,3.21,2.71,8,3.64,8,0.36
+8,"BRICS aggregate - Import payments","ARIMA (auto)",12,5.81,6.08,8,5.21,4,0.42
+8,"BRICS aggregate - Import payments","ETS damped trend",12,4.72,5.54,8,2.34,4,0.53
+8,"BRICS aggregate - Import payments","Random walk",12,10.01,11.52,8,5.97,4,0
+8,"BRICS aggregate - Import payments","Random walk + drift",12,4.65,3.81,8,5.98,4,0.54
+1,"China - Export receipts","ARIMA (auto)",19,13.08,9.29,8,15.26,11,0
+1,"China - Export receipts","ETS damped trend",19,14.27,13.32,8,14.93,11,-0.09
+1,"China - Export receipts","Random walk",19,13.08,9.29,8,15.26,11,0
+1,"China - Export receipts","Random walk + drift",19,12.81,8.6,8,15.15,11,0.02
+4,"China - Export receipts","ARIMA (auto)",16,23.83,29.16,8,16.89,8,0
+4,"China - Export receipts","ETS damped trend",16,21.79,26.42,8,15.85,8,0.09
+4,"China - Export receipts","Random walk",16,23.83,29.16,8,16.89,8,0
+4,"China - Export receipts","Random walk + drift",16,22.79,26.47,8,18.38,8,0.04
+8,"China - Export receipts","ARIMA (auto)",12,33.65,41.01,8,5.84,4,0
+8,"China - Export receipts","ETS damped trend",12,26.12,30.83,8,12.09,4,0.22
+8,"China - Export receipts","Random walk",12,33.65,41.01,8,5.84,4,0
+8,"China - Export receipts","Random walk + drift",12,24.75,26.93,8,19.69,4,0.26
+1,"China - Import payments","ARIMA (auto)",19,2.85,2.72,8,2.94,11,-0.13
+1,"China - Import payments","ETS damped trend",19,2.48,1.99,8,2.78,11,0.01
+1,"China - Import payments","Random walk",19,2.52,2.78,8,2.3,11,0
+1,"China - Import payments","Random walk + drift",19,2.35,2.29,8,2.38,11,0.07
+4,"China - Import payments","ARIMA (auto)",16,3.8,3.42,8,4.15,8,0.29
+4,"China - Import payments","ETS damped trend",16,3.1,3.45,8,2.7,8,0.42
+4,"China - Import payments","Random walk",16,5.36,6.51,8,3.88,8,0
+4,"China - Import payments","Random walk + drift",16,3.75,3,8,4.37,8,0.3
+8,"China - Import payments","ARIMA (auto)",12,6.27,5.41,8,7.72,4,0.41
+8,"China - Import payments","ETS damped trend",12,4.19,4.68,8,2.96,4,0.61
+8,"China - Import payments","Random walk",12,10.7,12.31,8,6.37,4,0
+8,"China - Import payments","Random walk + drift",12,5.32,3.37,8,7.89,4,0.5
+1,"EU (comparator) - Export receipts","ARIMA (auto)",19,5,6.54,8,3.46,11,0
+1,"EU (comparator) - Export receipts","ETS damped trend",19,4.62,5.08,8,4.25,11,0.07
+1,"EU (comparator) - Export receipts","Random walk",19,4.97,6.32,8,3.7,11,0
+1,"EU (comparator) - Export receipts","Random walk + drift",19,5.1,6.46,8,3.82,11,-0.03
+4,"EU (comparator) - Export receipts","ARIMA (auto)",16,5.01,5.72,8,4.18,8,0.08
+4,"EU (comparator) - Export receipts","ETS damped trend",16,6.74,4.67,8,8.31,8,-0.24
+4,"EU (comparator) - Export receipts","Random walk",16,5.42,4.73,8,6.03,8,0
+4,"EU (comparator) - Export receipts","Random walk + drift",16,6.15,6.72,8,5.52,8,-0.14
+8,"EU (comparator) - Export receipts","ARIMA (auto)",12,6.78,8.09,8,2.63,4,0.2
+8,"EU (comparator) - Export receipts","ETS damped trend",12,7.6,8.27,8,6.07,4,0.1
+8,"EU (comparator) - Export receipts","Random walk",12,8.43,9.23,8,6.54,4,0
+8,"EU (comparator) - Export receipts","Random walk + drift",12,6.58,7.69,8,3.39,4,0.22
+1,"EU (comparator) - Import payments","ARIMA (auto)",19,1.43,0.85,8,1.73,11,0.05
+1,"EU (comparator) - Import payments","ETS damped trend",19,1.34,0.6,8,1.68,11,0.11
+1,"EU (comparator) - Import payments","Random walk",19,1.51,0.85,8,1.85,11,0
+1,"EU (comparator) - Import payments","Random walk + drift",19,1.54,0.86,8,1.88,11,-0.02
+4,"EU (comparator) - Import payments","ARIMA (auto)",16,1.78,1.12,8,2.25,8,-0.04
+4,"EU (comparator) - Import payments","ETS damped trend",16,1.52,0.61,8,2.06,8,0.11
+4,"EU (comparator) - Import payments","Random walk",16,1.72,1.12,8,2.15,8,0
+4,"EU (comparator) - Import payments","Random walk + drift",16,1.79,1.1,8,2.28,8,-0.04
+8,"EU (comparator) - Import payments","ARIMA (auto)",12,2.34,2.73,8,1.22,4,-0.01
+8,"EU (comparator) - Import payments","ETS damped trend",12,1.45,1.46,8,1.44,4,0.37
+8,"EU (comparator) - Import payments","Random walk",12,2.31,2.73,8,1.05,4,0
+8,"EU (comparator) - Import payments","Random walk + drift",12,1.57,1.51,8,1.67,4,0.32
+1,"India - Export receipts","ARIMA (auto)",19,11.54,13.47,8,9.89,11,0
+1,"India - Export receipts","ETS damped trend",19,14.56,18.7,8,10.59,11,-0.27
+1,"India - Export receipts","Random walk",19,11.49,14.48,8,8.7,11,0
+1,"India - Export receipts","Random walk + drift",19,11.45,13.81,8,9.37,11,0
+4,"India - Export receipts","ARIMA (auto)",16,24.53,29.67,8,17.98,8,0.03
+4,"India - Export receipts","ETS damped trend",16,27.03,32.68,8,19.83,8,-0.07
+4,"India - Export receipts","Random walk",16,25.33,33.76,8,11.99,8,0
+4,"India - Export receipts","Random walk + drift",16,23.58,26.73,8,19.93,8,0.07
+8,"India - Export receipts","ARIMA (auto)",12,39.78,42.72,8,33.11,4,-0.02
+8,"India - Export receipts","ETS damped trend",12,33.11,34.19,8,30.84,4,0.15
+8,"India - Export receipts","Random walk",12,38.94,45.44,8,20.53,4,0
+8,"India - Export receipts","Random walk + drift",12,31.76,31.27,8,32.72,4,0.18
+1,"India - Import payments","ARIMA (auto)",19,4.93,4.61,8,5.15,11,0.35
+1,"India - Import payments","ETS damped trend",19,5.47,5.66,8,5.33,11,0.28
+1,"India - Import payments","Random walk",19,7.6,7.38,8,7.76,11,0
+1,"India - Import payments","Random walk + drift",19,7.74,7.55,8,7.88,11,-0.02
+4,"India - Import payments","ARIMA (auto)",16,4.77,4.62,8,4.92,8,-0.03
+4,"India - Import payments","ETS damped trend",16,5.41,4.33,8,6.31,8,-0.17
+4,"India - Import payments","Random walk",16,4.63,3.35,8,5.62,8,0
+4,"India - Import payments","Random walk + drift",16,4.98,3.7,8,5.99,8,-0.08
+8,"India - Import payments","ARIMA (auto)",12,5.16,5.79,8,3.58,4,0.06
+8,"India - Import payments","ETS damped trend",12,5,5.66,8,3.31,4,0.09
+8,"India - Import payments","Random walk",12,5.47,6.14,8,3.78,4,0
+8,"India - Import payments","Random walk + drift",12,6.99,8.01,8,4.26,4,-0.28

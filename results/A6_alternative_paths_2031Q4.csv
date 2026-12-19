@@ -1,0 +1,5 @@
+"key","path","date","value"
+"BRICS|export_receipts","Damped trend (ETS)",2031-10-01,6
+"BRICS|export_receipts","VAR (differences)",2031-10-01,0.7
+"BRICS|import_payments","Damped trend (ETS)",2031-10-01,35.7
+"BRICS|import_payments","VAR (differences)",2031-10-01,15.8

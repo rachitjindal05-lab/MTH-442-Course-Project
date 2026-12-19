@@ -1,0 +1,9 @@
+month,upi_volume_mn,upi_value_cr,precision,source,url,caveat,extracted
+2022-04,5580,983000,3 s.f.,StudyCafe (2 May 2022),https://studycafe.in/upi-breaks-all-records-in-april-total-5-58-billion-transactions-127513.html,Page does not name NPCI.,2026-10-24
+2022-05,5950,1041000,3 s.f.,Outlook Business (2 Jun 2022),https://www.outlookbusiness.com/news/upi-processed-rs-10-41-lakh-crore-worth-of-transactions-in-may-2022-news-199889,,2026-10-24
+2023-04,8900,1407000,2-3 s.f.,Business Standard citing NPCI (1 May 2023),https://www.business-standard.com/amp/india-news/upi-transactions-at-record-high-in-april-touch-rs-14-07-trn-123050100490_1.html,,2026-10-24
+2023-05,9410,1430000,3 s.f.,Business Standard citing NPCI (1 Jun 2023),https://www.business-standard.com/finance/news/upi-transactions-at-record-high-of-rs-14-3-trn-in-may-spike-in-10-days-123060100336_1.html,Value given as Rs 14.3 trillion (3 s.f.).,2026-10-24
+2024-04,13300,1964000,3 s.f.,Business Today (1 May 2024),https://www.businesstoday.in/amp/latest/economy/story/upi-transactions-dip-marginally-to-rs-1964-lakh-cr-in-april-from-rs-1978-lakh-cr-in-march-427817-2024-05-01,,2026-10-24
+2024-05,14000,2045000,volume is a lower bound,Entrackr citing NPCI (1 Jun 2024),https://entrackr.com/2024/06/upi-sets-new-record-in-may-with-14-billion-transactions-worth-over-rs-20-trillion,"Article says 'more than 14 billion', so 14,000 is a lower bound.",2026-10-24
+2025-04,17890,2395000,4 s.f.,Business Standard citing NPCI (1 May 2025),https://www.business-standard.com/amp/finance/news/upi-transaction-value-dips-3-to-23-9-trillion-in-april-volume-dips-2-125050100501_1.html,,2026-10-24
+2025-05,18680,2514000,4 s.f.,Entrackr citing NPCI (1 Jun 2025),https://entrackr.com/news/upi-transactions-rise-44-in-may-to-1868-bn-9325143,,2026-10-24

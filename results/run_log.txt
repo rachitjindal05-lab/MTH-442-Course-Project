@@ -1,0 +1,546 @@
+built 15 files in data; excluded observations: 10
+Registered S3 method overwritten by 'quantmod':
+  method            from
+  as.zoo.data.frame zoo 
+
+========================================================================
+A. Bank of Russia settlement shares (quarterly, 2013 Q1 - 2021 Q4)
+========================================================================
+         partner            flow first_quarter usd_first_pct last_quarter
+ BRICS aggregate Export receipts       2013 Q1          95.8      2021 Q4
+           China Export receipts       2013 Q1          95.9      2021 Q4
+           India Export receipts       2013 Q1          96.0      2021 Q4
+ EU (comparator) Export receipts       2013 Q1          76.1      2021 Q4
+ BRICS aggregate Import payments       2013 Q1          89.1      2021 Q4
+           China Import payments       2013 Q1          91.2      2021 Q4
+           India Import payments       2013 Q1          61.3      2021 Q4
+ EU (comparator) Import payments       2013 Q1          29.8      2021 Q4
+ usd_last_pct change_pp min_pct min_quarter max_pct
+         35.8     -60.0    12.6     2020 Q4    98.5
+         35.5     -60.4    10.8     2020 Q4    98.8
+         36.8     -59.2    10.6     2019 Q3    97.3
+         42.6     -33.5    39.0     2020 Q4    76.1
+         59.8     -29.3    56.9     2020 Q4    90.2
+         58.3     -32.9    55.4     2020 Q4    91.5
+         72.7      11.4    59.4     2020 Q1    74.9
+         20.9      -8.9    16.0     2020 Q2    36.1
+
+Stationarity (logit USD share):
+                            series        transform adf_p kpss_p
+ BRICS aggregate - Export receipts            level 0.046   0.01
+ BRICS aggregate - Export receipts first difference 0.010   0.10
+ BRICS aggregate - Import payments            level 0.399   0.01
+ BRICS aggregate - Import payments first difference 0.033   0.10
+
+Structural breaks (break falls after the quarter shown):
+                            series n_breaks              breaks_after
+ BRICS aggregate - Export receipts        1                   2018 Q3
+           China - Export receipts        0                      none
+           India - Export receipts        3 2014 Q4; 2017 Q4; 2019 Q3
+ EU (comparator) - Export receipts        1                   2016 Q2
+ BRICS aggregate - Import payments        2          2014 Q4; 2019 Q2
+           China - Import payments        1                   2019 Q2
+           India - Import payments        0                      none
+ EU (comparator) - Import payments        1                   2015 Q4
+
+========================================================================
+A3. Backtests on logit(USD share); errors in percentage points of the USD share
+========================================================================
+
+Best model by rolling-origin RMSE, and its skill versus the random walk:
+                            series               model holdout_rmse_pp
+ BRICS aggregate - Export receipts Random walk + drift           14.90
+           China - Export receipts Random walk + drift           15.43
+           India - Export receipts Random walk + drift           19.08
+ EU (comparator) - Export receipts    ETS damped trend            6.92
+ BRICS aggregate - Import payments    ETS damped trend            2.27
+           China - Import payments Random walk + drift            6.42
+           India - Import payments        ARIMA (auto)            4.89
+ EU (comparator) - Import payments    ETS damped trend            1.67
+ rolling_rmse_pp rolling_skill_vs_rw
+           11.54                0.02
+           12.81                0.02
+           11.45                0.00
+            4.62                0.07
+            2.04                0.15
+            2.35                0.07
+            4.93                0.35
+            1.34                0.11
+
+========================================================================
+A4. VAR(1) on first differences of logit(USD share), BRICS aggregate
+========================================================================
+VAR hold-out RMSE (pp): export 15.46 | import 4.72 
+VAR order (SC): 1 | stable: TRUE 
+ equation      term Estimate Std..Error t.value Pr...t..
+   export export.l1  -0.0008     0.1672 -0.0051   0.9960
+   export import.l1  -1.1855     0.7491 -1.5825   0.1244
+   export     const  -0.1677     0.1006 -1.6673   0.1062
+   export   d2020q4  -1.3716     0.5551 -2.4708   0.0196
+   export   d2021q1   1.4274     0.5892  2.4226   0.0219
+   import export.l1   0.1001     0.0371  2.6974   0.0115
+   import import.l1  -0.4121     0.1664 -2.4770   0.0193
+   import     const  -0.0619     0.0223 -2.7714   0.0096
+   import   d2020q4  -0.1152     0.1233 -0.9346   0.3577
+   import   d2021q1   0.1959     0.1309  1.4969   0.1452
+Breusch-Godfrey residual autocorrelation: p = 0.21 
+                                          null_hypothesis p_value
+ export USD share does not Granger-cause import USD share   0.009
+ import USD share does not Granger-cause export USD share   0.119
+
+========================================================================
+A5. How well is the trend pinned down with 35 quarterly changes? (block bootstrap)
+========================================================================
+         partner            flow drift_logit_per_year   lo95   hi95
+ BRICS aggregate Export receipts               -0.424 -1.087  0.132
+           China Export receipts               -0.429 -1.140  0.175
+           India Export receipts               -0.425 -1.085  0.099
+ EU (comparator) Export receipts               -0.166 -0.302 -0.015
+ BRICS aggregate Import payments               -0.195 -0.308 -0.095
+           China Import payments               -0.229 -0.348 -0.126
+           India Import payments                0.059 -0.133  0.188
+ EU (comparator) Import payments               -0.054 -0.164  0.053
+ pp_per_year_at_50pct share_of_draws_negative
+              -10.604                   0.928
+              -10.713                   0.919
+              -10.625                   0.942
+               -4.161                   0.986
+               -4.868                   1.000
+               -5.723                   1.000
+                1.484                   0.344
+               -1.355                   0.847
+
+========================================================================
+A6. Scenarios to 2031 Q4: what the 2013-2021 trend implies (bootstrap, 10th-90th percentile)
+========================================================================
+         partner            flow          variant  p10 median  p90
+ BRICS aggregate Export receipts     all quarters  0.0    0.6 20.1
+ BRICS aggregate Export receipts outlier-adjusted  0.0    0.7 17.5
+           China Export receipts     all quarters  0.0    0.6 22.3
+           China Export receipts outlier-adjusted  0.0    1.3 31.9
+           India Export receipts     all quarters  0.0    0.5 18.2
+           India Export receipts outlier-adjusted  0.0    0.2  5.3
+ EU (comparator) Export receipts     all quarters  5.9   13.2 26.2
+ EU (comparator) Export receipts outlier-adjusted  4.1    9.6 20.4
+ BRICS aggregate Import payments     all quarters  9.3   16.1 27.3
+ BRICS aggregate Import payments outlier-adjusted 10.0   17.4 28.9
+           China Import payments     all quarters  6.4   11.7 20.4
+           China Import payments outlier-adjusted  7.1   13.4 23.1
+           India Import payments     all quarters 60.5   79.8 90.9
+           India Import payments outlier-adjusted 58.5   79.7 91.0
+ EU (comparator) Import payments     all quarters  7.4   13.3 22.7
+ EU (comparator) Import payments outlier-adjusted  5.1   10.0 17.9
+
+Alternative BRICS-aggregate paths at 2031 Q4:
+                   key               path       date value
+ BRICS|export_receipts Damped trend (ETS) 2031-10-01   6.0
+ BRICS|export_receipts  VAR (differences) 2031-10-01   0.7
+ BRICS|import_payments Damped trend (ETS) 2031-10-01  35.7
+ BRICS|import_payments  VAR (differences) 2031-10-01  15.8
+
+========================================================================
+B. Plausibility check against published post-2022 figures
+========================================================================
+         partner            flow scenario_median_2026Q1 scenario_p10
+ BRICS aggregate Export receipts                    7.8          0.6
+           China Export receipts                    7.5          0.5
+           India Export receipts                    7.4          0.6
+ BRICS aggregate Import payments                   38.1         28.9
+           China Import payments                   33.7         24.2
+           India Import payments                   76.3         60.0
+ scenario_p90 published_all_partner_unfriendly_share_feb2026
+         47.1                                           13.1
+         52.3                                           13.1
+         49.1                                           13.1
+         49.1                                           13.1
+         45.1                                           13.1
+         86.1                                           13.1
+ scenario_median_above_published_share
+                                 FALSE
+                                 FALSE
+                                 FALSE
+                                  TRUE
+                                  TRUE
+                                  TRUE
+
+Reading: USD is only part of the 'unfriendly currency' group and the published figure covers all partners, so this is a rough plausibility check, not a test.
+
+========================================================================
+C. UPI (no interpolation) and Pix (complete months only)
+========================================================================
+UPI months in range: 64 | observed: 56 | missing (not imputed): 8 
+Warning message:
+In StructTS(x, type = "trend") :
+  possible convergence problem: 'optim' gave code = 52 and message ‘ERROR: ABNORMAL_TERMINATION_IN_LNSRCH’
+Backtest (train to Sep 2025, forecast Oct 2025 - Sep 2026):
+                            model mape_pct
+ Random walk + drift (end points)    13.44
+          ARIMA(0,1,1) with drift    15.72
+    Local linear trend (StructTS)     4.02
+Best model on the backtest: Local linear trend (StructTS) 
+UPI Sep 2026: 24.1 bn; forecast Sep 2027: 29.7 bn (80% band 25.4 - 34.7)
+
+Horizon sensitivity (billion transactions per month):
+                            model holdout_mape_pct sep2027_bn sep2031_bn
+ Random walk + drift (end points)            13.44       36.2      186.3
+          ARIMA(0,1,1) with drift            15.72       36.8      184.2
+    Local linear trend (StructTS)             4.02       29.7       64.9
+UPI year-on-year, Sep 2026 vs Sep 2025: 22.6%
+Pix months in file: 24 | complete and used: 23 
+   month pix_value_yoy_pct upi_value_yoy_pct
+ 2025-10              33.9              16.1
+ 2025-11              27.1              22.1
+ 2025-12              35.8              20.3
+ 2026-01              28.4              20.7
+ 2026-02              23.4              22.2
+ 2026-03              37.7              19.2
+ 2026-04              28.0                NA
+ 2026-05              23.4                NA
+ 2026-06              25.6              20.3
+ 2026-07              24.4              19.1
+ 2026-08              23.1              20.0
+Mean YoY growth: Pix value 28.3% (11 months), UPI value 20.0% (9 months)
+Unit check: sum of Pix Jan-Oct 2025 = 28409 (file units); press reports about R$ 28 trillion, so the unit is R$ billion.
+
+========================================================================
+D. BIS triennial FX turnover shares (% of a 200% total)
+========================================================================
+ currency share_2010 share_2022 change_pp share_2025
+      CNY        0.9        7.0       6.1      8.500
+      INR        0.9        1.6       0.7      1.930
+      ZAR        0.7        1.0       0.3      0.820
+      BRL        0.7        0.9       0.2      0.940
+      RUB        0.9        0.2      -0.7      0.035
+
+========================================================================
+A7. Rolling-origin validation at h = 1, 4, 8; errors in percentage points of the USD share
+========================================================================
+Best model per series and horizon (skill = 1 - RMSE / RMSE of the random walk; 0 = no better):
+                            series horizon_q               model rmse_pp
+ BRICS aggregate - Export receipts         1 Random walk + drift   11.54
+ BRICS aggregate - Export receipts         4    ETS damped trend   21.06
+ BRICS aggregate - Export receipts         8    ETS damped trend   24.31
+ BRICS aggregate - Import payments         1    ETS damped trend    2.04
+ BRICS aggregate - Import payments         4    ETS damped trend    2.81
+ BRICS aggregate - Import payments         8 Random walk + drift    4.65
+           China - Export receipts         1 Random walk + drift   12.81
+           China - Export receipts         4    ETS damped trend   21.79
+           China - Export receipts         8 Random walk + drift   24.75
+           China - Import payments         1 Random walk + drift    2.35
+           China - Import payments         4    ETS damped trend    3.10
+           China - Import payments         8    ETS damped trend    4.19
+ EU (comparator) - Export receipts         1    ETS damped trend    4.62
+ EU (comparator) - Export receipts         4        ARIMA (auto)    5.01
+ EU (comparator) - Export receipts         8 Random walk + drift    6.58
+ EU (comparator) - Import payments         1    ETS damped trend    1.34
+ EU (comparator) - Import payments         4    ETS damped trend    1.52
+ EU (comparator) - Import payments         8    ETS damped trend    1.45
+           India - Export receipts         1 Random walk + drift   11.45
+           India - Export receipts         4 Random walk + drift   23.58
+           India - Export receipts         8 Random walk + drift   31.76
+           India - Import payments         1        ARIMA (auto)    4.93
+           India - Import payments         4         Random walk    4.63
+           India - Import payments         8    ETS damped trend    5.00
+ n_origins skill_vs_rw
+        19        0.02
+        16        0.12
+        12        0.29
+        19        0.15
+        16        0.44
+        12        0.54
+        19        0.02
+        16        0.09
+        12        0.26
+        19        0.07
+        16        0.42
+        12        0.61
+        19        0.07
+        16        0.08
+        12        0.22
+        19        0.11
+        16        0.11
+        12        0.37
+        19        0.00
+        16        0.07
+        12        0.18
+        19        0.35
+        16        0.00
+        12        0.09
+Share of series x horizon cells where the best model beats the random walk by more than 10%: 58% (14 of 24)
+
+========================================================================
+A8. Residual diagnostics (logit USD share)
+========================================================================
+                            series arima_order arima_ljungbox_p arima_shapiro_p
+ BRICS aggregate - Export receipts     (0,1,0)            0.106           0.285
+           China - Export receipts     (0,1,1)            0.315           0.698
+           India - Export receipts     (0,1,0)            0.696           0.180
+ EU (comparator) - Export receipts     (0,1,1)            0.938           0.336
+ BRICS aggregate - Import payments     (0,1,1)            0.504           0.240
+           China - Import payments     (0,1,1)            0.663           0.134
+           India - Import payments     (2,0,1)            0.439           0.889
+ EU (comparator) - Import payments     (0,1,0)            0.116           0.039
+ ets_ljungbox_p ets_shapiro_p
+          0.195         0.650
+          0.209         0.720
+          0.754         0.693
+          0.871         0.908
+          0.487         0.161
+          0.536         0.180
+          0.000         0.438
+          0.050         0.010
+VAR(1) residuals: multivariate Jarque-Bera p = 0.352 | Breusch-Godfrey p = 0.21 
+
+========================================================================
+A9. Audit of the 2020 Q4 export observation (Bank of Russia file, vintage 7 April 2022)
+========================================================================
+ group currency q2_2020 q3_2020 q4_2020 q1_2021 change_into_q4_pp
+   ALL      EUR    24.4    24.5    36.3    27.2              11.8
+ BRICS      EUR    14.7    33.0    79.5    36.8              46.5
+ CHINA      EUR    16.3    40.3    83.2    43.1              42.9
+    EU      EUR    46.7    42.4    49.6    48.2               7.2
+ INDIA      EUR     7.0     4.9    12.6     6.9               7.7
+   ALL      RUB    16.1    16.7    13.7    14.3              -3.0
+ BRICS      RUB    22.2    21.6     5.1    18.5             -16.5
+ CHINA      RUB    13.4    10.4     3.1    11.0              -7.3
+    EU      RUB    11.7    11.5    10.3     8.3              -1.2
+ INDIA      RUB    68.0    65.7    42.5    55.4             -23.2
+   ALL      USD    57.4    56.4    48.1    56.5              -8.3
+ BRICS      USD    50.4    36.7    12.6    38.7             -24.1
+ CHINA      USD    54.9    38.3    10.8    38.7             -27.5
+    EU      USD    40.2    44.9    39.0    42.4              -5.9
+ INDIA      USD    25.0    29.4    44.9    37.7              15.5
+ robust_z_of_change
+                6.4
+               14.2
+               12.5
+                1.5
+                4.4
+               -2.8
+               -6.7
+               -5.8
+               -0.7
+               -5.9
+               -2.9
+               -4.8
+               -4.3
+               -0.9
+                5.1
+Internal consistency: 900 complete group-quarters; largest deviation of the four currency shares from 100 = 0.10 pp
+
+Effect of the 2020 swing on the export drift (all quarters vs the three swing quarters replaced by the median change):
+         partner drift_logit_per_year   lo95   hi95 adj_drift_logit_per_year
+ BRICS aggregate               -0.424 -1.087  0.132                   -0.404
+           China               -0.429 -1.140  0.175                   -0.369
+           India               -0.425 -1.085  0.099                   -0.507
+ EU (comparator)               -0.166 -0.302 -0.015                   -0.201
+ adj_lo95 adj_hi95
+   -1.068    0.121
+   -1.063    0.214
+   -1.172   -0.015
+   -0.339   -0.054
+
+========================================================================
+B2. Published bilateral trade totals (post-2022)
+========================================================================
+         pair period  value growth_pct
+ China-Russia   2022 190.27         NA
+ China-Russia   2023 240.10       26.2
+ China-Russia   2024 244.80        2.0
+ China-Russia   2025 228.10       -6.8
+(Growth is computed from the rounded totals, so it can differ by 0.1 pp from the rates the press reports.)
+
+========================================================================
+C2. UPI missing months recovered from press reports of NPCI data (validation and sensitivity)
+========================================================================
+   month press_volume_mn model_implied_mn difference_pct avg_ticket_inr
+ 2022-04            5580             5387            3.6           1762
+ 2022-05            5950             5654            5.2           1750
+ 2023-04            8900             8916           -0.2           1581
+ 2023-05            9410             9253            1.7           1520
+ 2024-04           13300            13335           -0.3           1477
+ 2024-05           14000            13721            2.0           1461
+ 2025-04           17890            18010           -0.7           1339
+ 2025-05           18680            18400            1.5           1346
+Average ticket (INR per transaction) in the NPCI files: 1217 - 1950; in the recovered months: 1339 - 1762
+                            model holdout_mape_gap_pct holdout_mape_filled_pct
+ Random walk + drift (end points)                13.44                   13.44
+          ARIMA(0,1,1) with drift                15.72                   15.59
+    Local linear trend (StructTS)                 4.02                    3.97
+ sep2027_gap_bn sep2027_filled_bn
+           36.2              36.2
+           36.8              36.7
+           29.7              29.6
+The main analysis keeps the gaps; the press-recovered values are used only in this check.
+
+========================================================================
+E1. Change in each currency's share of settlement, 2013 Q1 to 2021 Q4 (pp)
+========================================================================
+ group            flow currency share_2013Q1 share_2021Q4 change_pp
+ BRICS export_receipts      RUB          0.9         13.4      12.5
+ BRICS export_receipts      USD         95.8         35.8     -60.0
+ BRICS export_receipts      EUR          1.4         44.6      43.2
+ BRICS export_receipts    OTHER          1.9          6.2       4.3
+ BRICS import_payments      RUB          4.1          5.1       1.0
+ BRICS import_payments      USD         89.1         59.8     -29.3
+ BRICS import_payments      EUR          4.7         10.1       5.4
+ BRICS import_payments    OTHER          2.1         25.0      22.9
+ CHINA export_receipts      RUB          0.7          7.9       7.2
+ CHINA export_receipts      USD         95.9         35.5     -60.4
+ CHINA export_receipts      EUR          0.6         49.6      49.0
+ CHINA export_receipts    OTHER          2.8          7.0       4.2
+ CHINA import_payments      RUB          2.3          4.7       2.4
+ CHINA import_payments      USD         91.2         58.3     -32.9
+ CHINA import_payments      EUR          4.4         10.2       5.8
+ CHINA import_payments    OTHER          2.1         26.8      24.7
+ INDIA export_receipts      RUB          1.1         56.4      55.3
+ INDIA export_receipts      USD         96.0         36.8     -59.2
+ INDIA export_receipts      EUR          2.9          6.7       3.8
+ INDIA export_receipts    OTHER          0.0          0.1       0.1
+ INDIA import_payments      RUB         26.8         13.5     -13.3
+ INDIA import_payments      USD         61.3         72.7      11.4
+ INDIA import_payments      EUR          6.4          8.5       2.1
+ INDIA import_payments    OTHER          5.5          5.3      -0.2
+
+========================================================================
+A7b. Honest check of model selection (select on origins up to 2018 Q4, evaluate on later origins)
+========================================================================
+                            series horizon_q selected_on_early_origins n_early
+ BRICS aggregate - Export receipts         1       Random walk + drift       8
+ BRICS aggregate - Export receipts         4          ETS damped trend       8
+ BRICS aggregate - Export receipts         8       Random walk + drift       8
+ BRICS aggregate - Import payments         1          ETS damped trend       8
+ BRICS aggregate - Import payments         4       Random walk + drift       8
+ BRICS aggregate - Import payments         8       Random walk + drift       8
+           China - Export receipts         1       Random walk + drift       8
+           China - Export receipts         4          ETS damped trend       8
+           China - Export receipts         8       Random walk + drift       8
+           China - Import payments         1          ETS damped trend       8
+           China - Import payments         4       Random walk + drift       8
+           China - Import payments         8       Random walk + drift       8
+ EU (comparator) - Export receipts         1          ETS damped trend       8
+ EU (comparator) - Export receipts         4          ETS damped trend       8
+ EU (comparator) - Export receipts         8       Random walk + drift       8
+ EU (comparator) - Import payments         1          ETS damped trend       8
+ EU (comparator) - Import payments         4          ETS damped trend       8
+ EU (comparator) - Import payments         8          ETS damped trend       8
+           India - Export receipts         1              ARIMA (auto)       8
+           India - Export receipts         4       Random walk + drift       8
+           India - Export receipts         8       Random walk + drift       8
+           India - Import payments         1              ARIMA (auto)       8
+           India - Import payments         4               Random walk       8
+           India - Import payments         8          ETS damped trend       8
+ n_late late_rmse_selected_pp late_rmse_random_walk_pp late_skill_vs_rw
+     11                 13.25                    13.23             0.00
+      8                 15.12                    14.80            -0.02
+      4                 22.48                     4.46            -4.04
+     11                  2.17                     2.36             0.08
+      8                  3.64                     3.68             0.01
+      4                  5.98                     5.97             0.00
+     11                 15.15                    15.26             0.01
+      8                 15.85                    16.89             0.06
+      4                 19.69                     5.84            -2.37
+     11                  2.78                     2.30            -0.21
+      8                  4.37                     3.88            -0.13
+      4                  7.89                     6.37            -0.24
+     11                  4.25                     3.70            -0.15
+      8                  8.31                     6.03            -0.38
+      4                  3.39                     6.54             0.48
+     11                  1.68                     1.85             0.09
+      8                  2.06                     2.15             0.04
+      4                  1.44                     1.05            -0.37
+     11                  9.89                     8.70            -0.14
+      8                 19.93                    11.99            -0.66
+      4                 32.72                    20.53            -0.59
+     11                  5.15                     7.76             0.34
+      8                  5.62                     5.62             0.00
+      4                  3.31                     3.78             0.12
+Cells where the early-selected model beats the random walk by more than 10% on later origins: 3 of 24
+
+========================================================================
+F. IMF Global Trade Invoicing Currency Patterns Database
+========================================================================
+Country codes: 131 | country-years in sheet: 4716 | with any value: 1953 | years: 1989 - 2024 
+ iso3    variable n_years first_year last_year
+  RUS  export_usd      16       2008      2023
+  RUS  export_cny       2       2022      2023
+  RUS export_home      16       2008      2023
+  RUS  import_usd      16       2008      2023
+  RUS  import_cny       8       2016      2023
+  CHN         all       0         NA        NA
+  IND  export_usd      18       1991      2014
+  IND  export_cny       0         NA        NA
+  IND export_home      10       1991      2000
+  IND  import_usd      18       1991      2014
+  IND  import_cny       0         NA        NA
+  BRA  export_usd      27       1997      2023
+  BRA  export_cny       0         NA        NA
+  BRA export_home      27       1997      2023
+  BRA  import_usd      27       1997      2023
+  BRA  import_cny      19       2004      2023
+  ZAF  export_usd       9       2003      2024
+  ZAF  export_cny       8       2017      2024
+  ZAF export_home       9       2003      2024
+  ZAF  import_usd       0         NA        NA
+  ZAF  import_cny       0         NA        NA
+BRICS-related codes absent from the panel: CHN, IRN, EGY, ARE, ETH 
+
+IMF Russia entries vs Bank of Russia all-partner annual means (pp):
+            flow currency imf_variable     years max_abs_difference_pp
+ export_receipts      USD   export_usd 2013-2021                  0.17
+ export_receipts      EUR   export_eur 2013-2021                  0.45
+ export_receipts      RUB  export_home 2013-2021                  0.28
+ import_payments      USD   import_usd 2013-2021                  0.10
+ import_payments      EUR   import_eur 2013-2021                  0.10
+ import_payments      RUB  import_home 2013-2021                  0.10
+ mean_abs_difference_pp
+                   0.10
+                   0.13
+                   0.06
+                   0.05
+                   0.05
+                   0.04
+
+USD share, all Russian partners: pre-2022 trend scenarios vs IMF-reported actual (annual):
+            flow year imf_actual_usd_pct trend_p10 trend_median trend_p90
+ export_receipts 2022               40.0      47.9         51.8      54.5
+ export_receipts 2023               22.9      41.8         47.9      53.6
+ import_payments 2022               31.7      33.9         36.2      37.3
+ import_payments 2023               16.8      32.1         35.8      38.4
+ ets_damped actual_below_p10
+       51.6             TRUE
+       49.2             TRUE
+       35.8             TRUE
+       35.6             TRUE
+ year    flow      USD       EUR       CNY   rouble unclassified
+ 2013 Exports 79.60000  9.100000        NA 10.20000          1.1
+ 2013 Imports 40.60000 29.900000        NA 28.00000          1.5
+ 2021 Exports 54.50000 29.700001        NA 14.30000          1.5
+ 2021 Imports 35.80000 30.400000  3.424675 27.90000          2.5
+ 2022 Exports 39.97007 24.068987  7.505101 27.43484          1.0
+ 2022 Imports 31.65433 23.401072 14.385007 28.34408          2.2
+ 2023 Exports 22.91166  8.586331 26.271475 38.80985          3.4
+ 2023 Imports 16.76964 16.230007 32.433739 29.92332          4.6
+ iso3   flow first_year last_year usd_first usd_2013 usd_2021 usd_last
+  BRA export       1997      2023      97.9     94.1     95.7     95.8
+  BRA import       1997      2023      85.7     81.6     82.5     80.3
+  IND export       1991      2014      57.2     86.6       NA     86.8
+  IND import       1991      2014      59.7     86.3       NA     89.4
+  ZAF export       2003      2024      52.0       NA     46.7     39.4
+  RUS export       2008      2023      83.1     79.6     54.5     22.9
+  RUS import       2008      2023      51.0     40.6     35.8     16.8
+ home_2013 home_last
+       2.2       1.3
+       3.7       7.2
+        NA       0.3
+        NA       0.0
+        NA      53.7
+      10.2      38.8
+      28.0      29.9
+
+Predictive-failure test, break at 2022 (indicative: 14 pre-break years, 2 post-break years; serially correlated errors may affect inference):
+     series pre_2022_years n_pre n_post     F  p_value
+ export_usd      2008-2021    14      2 19.41 1.74e-04
+ import_usd      2008-2021    14      2 54.22 9.78e-07
+
+Done. Tables and figures written to: results 

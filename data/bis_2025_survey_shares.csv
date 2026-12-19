@@ -1,0 +1,8 @@
+currency,share_april2025_of_200pct_total,basis,source_url,extracted
+USD,89.2,BIS stated,https://www.bis.org/statistics/rpfx25_fx.htm ; https://www.bis.org/statistics/rpfx25_fx_annex.pdf,2026-10-24
+EUR,28.9,BIS stated,https://www.bis.org/statistics/rpfx25_fx.htm ; https://www.bis.org/statistics/rpfx25_fx_annex.pdf,2026-10-24
+CNY,8.5,"BIS stated; ties to 817,479/9,595,469",https://www.bis.org/statistics/rpfx25_fx.htm ; https://www.bis.org/statistics/rpfx25_fx_annex.pdf,2026-10-24
+INR,1.93,computed from BIS annex daily average,https://www.bis.org/statistics/rpfx25_fx.htm ; https://www.bis.org/statistics/rpfx25_fx_annex.pdf,2026-10-24
+BRL,0.94,computed,https://www.bis.org/statistics/rpfx25_fx.htm ; https://www.bis.org/statistics/rpfx25_fx_annex.pdf,2026-10-24
+ZAR,0.82,computed,https://www.bis.org/statistics/rpfx25_fx.htm ; https://www.bis.org/statistics/rpfx25_fx_annex.pdf,2026-10-24
+RUB,0.035,computed,https://www.bis.org/statistics/rpfx25_fx.htm ; https://www.bis.org/statistics/rpfx25_fx_annex.pdf,2026-10-24

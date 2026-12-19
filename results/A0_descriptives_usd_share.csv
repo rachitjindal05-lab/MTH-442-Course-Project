@@ -1,0 +1,9 @@
+"partner","flow","first_quarter","usd_first_pct","last_quarter","usd_last_pct","change_pp","min_pct","min_quarter","max_pct"
+"BRICS aggregate","Export receipts","2013 Q1",95.8,"2021 Q4",35.8,-60,12.6,"2020 Q4",98.5
+"China","Export receipts","2013 Q1",95.9,"2021 Q4",35.5,-60.4,10.8,"2020 Q4",98.8
+"India","Export receipts","2013 Q1",96,"2021 Q4",36.8,-59.2,10.6,"2019 Q3",97.3
+"EU (comparator)","Export receipts","2013 Q1",76.1,"2021 Q4",42.6,-33.5,39,"2020 Q4",76.1
+"BRICS aggregate","Import payments","2013 Q1",89.1,"2021 Q4",59.8,-29.3,56.9,"2020 Q4",90.2
+"China","Import payments","2013 Q1",91.2,"2021 Q4",58.3,-32.9,55.4,"2020 Q4",91.5
+"India","Import payments","2013 Q1",61.3,"2021 Q4",72.7,11.4,59.4,"2020 Q1",74.9
+"EU (comparator)","Import payments","2013 Q1",29.8,"2021 Q4",20.9,-8.9,16,"2020 Q2",36.1

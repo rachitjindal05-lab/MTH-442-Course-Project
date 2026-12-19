@@ -1,0 +1,13 @@
+"month","model","volume_mn","lo80","hi80"
+2026-10-01,"Local linear trend (StructTS)",24821,23225,26527
+2026-11-01,"Local linear trend (StructTS)",25229,23511,27071
+2026-12-01,"Local linear trend (StructTS)",25643,23778,27653
+2027-01-01,"Local linear trend (StructTS)",26064,24025,28275
+2027-02-01,"Local linear trend (StructTS)",26491,24253,28936
+2027-03-01,"Local linear trend (StructTS)",26926,24463,29637
+2027-04-01,"Local linear trend (StructTS)",27368,24656,30379
+2027-05-01,"Local linear trend (StructTS)",27817,24832,31161
+2027-06-01,"Local linear trend (StructTS)",28274,24994,31984
+2027-07-01,"Local linear trend (StructTS)",28738,25141,32849
+2027-08-01,"Local linear trend (StructTS)",29210,25276,33755
+2027-09-01,"Local linear trend (StructTS)",29689,25398,34705

@@ -1,0 +1,7 @@
+"partner","flow","scenario_median_2026Q1","scenario_p10","scenario_p90","published_all_partner_unfriendly_share_feb2026","scenario_median_above_published_share"
+"BRICS aggregate","Export receipts",7.8,0.6,47.1,13.1,FALSE
+"China","Export receipts",7.5,0.5,52.3,13.1,FALSE
+"India","Export receipts",7.4,0.6,49.1,13.1,FALSE
+"BRICS aggregate","Import payments",38.1,28.9,49.1,13.1,TRUE
+"China","Import payments",33.7,24.2,45.1,13.1,TRUE
+"India","Import payments",76.3,60,86.1,13.1,TRUE

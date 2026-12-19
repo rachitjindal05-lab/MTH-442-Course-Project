@@ -1,0 +1,7 @@
+"flow","currency","imf_variable","years","max_abs_difference_pp","mean_abs_difference_pp"
+"export_receipts","USD","export_usd","2013-2021",0.17,0.1
+"export_receipts","EUR","export_eur","2013-2021",0.45,0.13
+"export_receipts","RUB","export_home","2013-2021",0.28,0.06
+"import_payments","USD","import_usd","2013-2021",0.1,0.05
+"import_payments","EUR","import_eur","2013-2021",0.1,0.05
+"import_payments","RUB","import_home","2013-2021",0.1,0.04
